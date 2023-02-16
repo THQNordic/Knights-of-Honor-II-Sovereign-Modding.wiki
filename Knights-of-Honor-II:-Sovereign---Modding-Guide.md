@@ -1,10 +1,3 @@
-NOTE:
-=====
-
-The latest version of this guide is also available on GitHub:
-https://github.com/THQNordic/Knights-of-Honor-II-Sovereign-Modding/blob/main/KoH2-ModdingGuide.md
-
-
 How to create a basic mod
 =========================
 
