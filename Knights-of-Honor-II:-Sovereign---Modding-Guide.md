@@ -1,3 +1,5 @@
+Note: This repository also includes an [example mod project](https://github.com/THQNordic/Knights-of-Honor-II-Sovereign-Modding).
+
 How to create a basic mod
 =========================
 
